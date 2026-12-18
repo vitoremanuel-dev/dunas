@@ -26,9 +26,8 @@ const SuiteEstarVip = () => {
   ];
 
   const prices = [
-    { description: "Permanência de 2 horas", value: "150,00" },
-    { description: "Cada meia hora excedente", value: "35,00" },
-    { description: "Pernoite de 8 horas", value: "300,00" },
+    { description: "Permanência de 2 horas", value: "160,00" },
+    { description: "Cada meia hora excedente", value: "40,00" },
     { description: "Terceira pessoa na suíte", value: "35,00" },
   ];
 
